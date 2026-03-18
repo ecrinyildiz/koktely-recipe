@@ -1,0 +1,46 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Backend local/runtime files
+backend/db.sqlite3
+backend/.env
+backend/*.log
+backend/staticfiles/
+backend/media/
+
+# iOS / Xcode
+ios/**/*.xcuserstate
+ios/**/xcuserdata/
+ios/**/.DS_Store
+ios/**/DerivedData/
+ios/**/build/
+ios/**/.build/
+ios/**/*.ipa
+ios/**/*.dSYM
+
+# Swift Package Manager
+ios/.swiftpm/
+ios/Package.resolved
